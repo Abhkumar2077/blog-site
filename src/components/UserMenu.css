@@ -1,0 +1,143 @@
+/* ===== USER MENU COMPONENT STYLES ===== */
+.user-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.user-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #3182ce;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  min-width: 200px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.dark .user-dropdown {
+  background: #2d3748;
+  border-color: #4a5568;
+  color: #e2e8f0;
+}
+
+.user-info {
+  padding: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dark .user-info {
+  border-bottom-color: #4a5568;
+}
+
+.user-info strong {
+  display: block;
+  color: #2d3748;
+  margin-bottom: 0.25rem;
+}
+
+.dark .user-info strong {
+  color: #e2e8f0;
+}
+
+.user-info span {
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.dark .user-info span {
+  color: #a0aec0;
+}
+
+.dropdown-divider {
+  height: 1px;
+  background: #e2e8f0;
+}
+
+.dark .dropdown-divider {
+  background: #4a5568;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 0.9rem;
+  color: #4a5568;
+  gap: 0.5rem;
+}
+
+.dark .dropdown-item {
+  color: #e2e8f0;
+}
+
+.dropdown-item:hover {
+  background: #f7fafc;
+}
+
+.dark .dropdown-item:hover {
+  background: #4a5568;
+}
+
+.theme-icon {
+  font-size: 1rem;
+}
+
+.logout-btn {
+  color: #e53e3e;
+}
+
+.logout-btn:hover {
+  background: #fed7d7;
+}
+
+.dark .logout-btn:hover {
+  background: #742a2a;
+}
+
+.dropdown-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 999;
+}
